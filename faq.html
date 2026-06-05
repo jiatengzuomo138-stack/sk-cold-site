@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>よくある質問（FAQ）｜株式会社エスケイコールド（SK COLD）</title>
+  <meta name="description" content="会社概要・業務内容・採用・給与・勤務・待遇・配送依頼まで。株式会社エスケイコールドへのよくあるご質問をカテゴリ別・検索で探せます。チャットボットでもお答えします。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%230b1322'/%3E%3Cpath d='M13 30c3 0 4-12 7-12s4 12 7 12 4-9 8-9' stroke='%2334d3ee' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='35' cy='21' r='2.6' fill='%2334d3ee'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <link rel="stylesheet" href="assets/css/chatbot.css?v=6">
+</head>
+<body data-page="faq">
+  <div id="site-header"></div>
+
+  <main>
+    <header class="page-hero">
+      <div class="page-hero__deco">FAQ</div>
+      <div class="container">
+        <span class="eyebrow">FAQ</span>
+        <h1>よくある質問</h1>
+        <nav class="breadcrumb"><a href="index.html">ホーム</a><span>/</span>よくある質問</nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <p class="lead reveal mb-3">求職者の方・荷主の方からよくいただくご質問をまとめました。<br>キーワード検索やカテゴリで絞り込めます。解決しない場合は右下のチャットやお問い合わせへ。</p>
+
+        <!-- ツールバー -->
+        <div class="glass faq-toolbar">
+          <div class="faq-search-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="faq-search" class="input" type="search" placeholder="キーワードで検索（例：未経験、年収、休日、見積もり）" autocomplete="off">
+          </div>
+          <div id="faq-filter" class="faq-filter"></div>
+        </div>
+
+        <p class="faq-count-line"><b id="faq-count">0</b> 件の質問を表示中</p>
+
+        <!-- FAQ本体（JSで生成） -->
+        <div id="faq-app"></div>
+
+        <!-- 解決しない場合 -->
+        <div class="cta-band reveal mt-4">
+          <h2>お探しの答えが見つかりませんか？</h2>
+          <p>右下のチャットボットがその場でお答えします。<br>個別のご相談は、お問い合わせフォームよりお気軽にどうぞ。</p>
+          <div class="row gap-sm">
+            <a class="btn btn-primary btn-lg" href="contact.html">お問い合わせ
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-ghost btn-lg" href="recruit.html">採用情報を見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="chat-root"></div>
+
+  <script src="assets/data/faq.js"></script>
+  <script src="assets/js/site.js?v=6"></script>
+  <script src="assets/js/chatbot.js"></script>
+  <script src="assets/js/faq-page.js"></script>
+</body>
+</html>
